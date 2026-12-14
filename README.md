@@ -27,6 +27,6 @@ npm run build
 
 ## Alcance y datos
 
-Este repositorio contiene solo la parte frontend; el backend y sus datos locales se mantienen en el repositorio principal. No incluye videos, anotaciones, bases de datos, checkpoints ni modelos. El candidato de detección es experimental y no está validado; la interfaz no debe presentarlo como un modelo de producción.
+Este repositorio contiene solo la parte frontend; el backend y sus datos locales se mantienen en el repositorio principal. No incluye videos, anotaciones, bases de datos, checkpoints ni modelos. La opción de análisis y guardado registra hallazgos del video defectuoso; en Revisiones se muestra la evidencia con su caja y se permite registrar una decisión humana.
 
 La aplicación no incorpora autenticación ni una cámara real. Las decisiones de inspección corresponden a una persona.
